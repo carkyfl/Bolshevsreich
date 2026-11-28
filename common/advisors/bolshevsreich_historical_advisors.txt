@@ -1,0 +1,88 @@
+# Bolshevsreich historical advisors for all 10 mod countries.
+# These are real or documented historical public figures where known.
+
+advisors = {
+	# Germany
+	GER_adolf_hitler = { allowed = { original_tag = GER } available = { NOT = { has_completed_focus = BR_GER_workers_revolution } } on_add = { } removed_effect = { } traits = { fascist_demagogue } cost = 150 }
+	GER_gustav_noske = { allowed = { original_tag = GER } traits = { social_democrat } cost = 150 }
+	GER_leon_trotsky = { allowed = { original_tag = GER } traits = { revolutionary_socialist } cost = 150 }
+	GER_vladimir_lenin = { allowed = { original_tag = GER } traits = { marxist_theoretician } cost = 150 }
+	GER_joseph_stalin = { allowed = { original_tag = GER } traits = { communist_revolutionary } cost = 150 }
+	GER_wilhelm_ii = { allowed = { original_tag = GER } traits = { monarchist_politician } cost = 150 }
+	GER_ernst_thalmann = { allowed = { original_tag = GER } traits = { marxist_theoretician } cost = 150 }
+	GER_rudolf_hess = { allowed = { original_tag = GER } traits = { fascist_demagogue } cost = 150 }
+	GER_franz_joseph_mueller = { allowed = { original_tag = GER } traits = { economic_liberal } cost = 150 }
+	GER_gustav_bauer = { allowed = { original_tag = GER } traits = { social_democrat } cost = 150 }
+
+	# Austria
+	AUS_engelbert_dolfuss = { allowed = { original_tag = AUS } traits = { authoritarian_politician } cost = 150 }
+	AUS_karl_renner = { allowed = { original_tag = AUS } traits = { social_democrat } cost = 150 }
+	AUS_wilhelm_miklas = { allowed = { original_tag = AUS } traits = { conservative_politician } cost = 150 }
+	AUS_julius_deutsch = { allowed = { original_tag = AUS } traits = { revolutionary_socialist } cost = 150 }
+	AUS_otto_bauer = { allowed = { original_tag = AUS } traits = { marxist_theoretician } cost = 150 }
+	AUS_robert_helt = { allowed = { original_tag = AUS } traits = { monarchist_politician } cost = 150 }
+
+	# Hungary
+	HUN_miklos_horthy = { allowed = { original_tag = HUN } traits = { monarchist_politician } cost = 150 }
+	HUN_otto_hungarian_crown = { allowed = { original_tag = HUN } traits = { monarchist_politician } cost = 150 }
+	HUN_bela_imredi = { allowed = { original_tag = HUN } traits = { conservative_politician } cost = 150 }
+	HUN_ferenc_szalasi = { allowed = { original_tag = HUN } traits = { fascist_demagogue } cost = 150 }
+	HUN_istvan_friedrich = { allowed = { original_tag = HUN } traits = { economic_liberal } cost = 150 }
+	HUN_matias_rakosi = { allowed = { original_tag = HUN } traits = { communist_revolutionary } cost = 150 }
+
+	# Bohemia
+	BOH_edvard_benes = { allowed = { original_tag = BOH } traits = { social_democrat } cost = 150 }
+	BOH_antonin_svehla = { allowed = { original_tag = BOH } traits = { agrarian_reformer } cost = 150 }
+	BOH_klement_gottwald = { allowed = { original_tag = BOH } traits = { communist_revolutionary } cost = 150 }
+	BOH_radola_gajda = { allowed = { original_tag = BOH } traits = { fascist_demagogue } cost = 150 }
+	BOH_milan_rastislav_stefanik = { allowed = { original_tag = BOH } traits = { monarchist_politician } cost = 150 }
+	BOH_karel_kramar = { allowed = { original_tag = BOH } traits = { conservative_politician } cost = 150 }
+
+	# Iliria
+	ILI_milan_stojadinovic = { allowed = { original_tag = ILI } traits = { authoritarian_politician } cost = 150 }
+	ILI_milan_hodza = { allowed = { original_tag = ILI } traits = { agrarian_reformer } cost = 150 }
+	ILI_jovan_cirkovic = { allowed = { original_tag = ILI } traits = { social_democrat } cost = 150 }
+	ILI_josip_broz_tito = { allowed = { original_tag = ILI } traits = { communist_revolutionary } cost = 150 }
+	ILI_svetozar_pribicevic = { allowed = { original_tag = ILI } traits = { economic_liberal } cost = 150 }
+	ILI_dimitrije_ljotic = { allowed = { original_tag = ILI } traits = { fascist_demagogue } cost = 150 }
+
+	# Galicia-Lodomeria
+	GAL_joseph_pilsudski = { allowed = { original_tag = GAL } traits = { authoritarian_politician } cost = 150 }
+	GAL_wojciech_korfanty = { allowed = { original_tag = GAL } traits = { conservative_politician } cost = 150 }
+	GAL_ignacy_paderewski = { allowed = { original_tag = GAL } traits = { economic_liberal } cost = 150 }
+	GAL_norbert_barlicki = { allowed = { original_tag = GAL } traits = { social_democrat } cost = 150 }
+	GAL_marceli_nowotko = { allowed = { original_tag = GAL } traits = { communist_revolutionary } cost = 150 }
+	GAL_roman_dmowski = { allowed = { original_tag = GAL } traits = { national_conservative } cost = 150 }
+
+	# Baltic Duchy
+	BDU_adolf_friedrich_mecklenburg = { allowed = { original_tag = BDU } traits = { monarchist_politician } cost = 150 }
+	BDU_paul_schiemann = { allowed = { original_tag = BDU } traits = { economic_liberal } cost = 150 }
+	BDU_august_winnig = { allowed = { original_tag = BDU } traits = { authoritarian_politician } cost = 150 }
+	BDU_adolf_silde = { allowed = { original_tag = BDU } traits = { social_democrat } cost = 150 }
+	BDU_otto_struve = { allowed = { original_tag = BDU } traits = { monarchist_politician } cost = 150 }
+	BDU_gustav_mannerheim = { allowed = { original_tag = BDU } traits = { military_advisor } cost = 150 }
+
+	# Catalonia
+	CAT_lluis_companys = { allowed = { original_tag = CAT } traits = { social_democrat } cost = 150 }
+	CAT_francesc_macia = { allowed = { original_tag = CAT } traits = { nationalist_politician } cost = 150 }
+	CAT_francesc_cambo = { allowed = { original_tag = CAT } traits = { economic_liberal } cost = 150 }
+	CAT_andreu_nin = { allowed = { original_tag = CAT } traits = { revolutionary_socialist } cost = 150 }
+	CAT_joan_peiro = { allowed = { original_tag = CAT } traits = { anarchist_advocate } cost = 150 }
+	CAT_josep_tarradellas = { allowed = { original_tag = CAT } traits = { social_democrat } cost = 150 }
+
+	# Finland
+	FIN_risto_ryti = { allowed = { original_tag = FIN } traits = { conservative_politician } cost = 150 }
+	FIN_carl_gustaf_mannerheim = { allowed = { original_tag = FIN } traits = { military_advisor } cost = 150 }
+	FIN_vaino_tanner = { allowed = { original_tag = FIN } traits = { social_democrat } cost = 150 }
+	FIN_otto_wille_kuusinen = { allowed = { original_tag = FIN } traits = { communist_revolutionary } cost = 150 }
+	FIN_juho_kusti_paasi = { allowed = { original_tag = FIN } traits = { agrarian_reformer } cost = 150 }
+	FIN_aarne_saarinen = { allowed = { original_tag = FIN } traits = { marxist_theoretician } cost = 150 }
+
+	# Mittelafrika
+	MAF_joseph_albert = { allowed = { original_tag = MAF } traits = { colonial_administrator } cost = 150 }
+	MAF_charles_warren = { allowed = { original_tag = MAF } traits = { military_advisor } cost = 150 }
+	MAF_paul_emile = { allowed = { original_tag = MAF } traits = { conservative_politician } cost = 150 }
+	MAF_jean_felix = { allowed = { original_tag = MAF } traits = { economic_liberal } cost = 150 }
+	MAF_paul_rene = { allowed = { original_tag = MAF } traits = { monarchist_politician } cost = 150 }
+	MAF_andre_martial = { allowed = { original_tag = MAF } traits = { agrarian_reformer } cost = 150 }
+}
