@@ -1,0 +1,71 @@
+# German political continuation tree. This standalone tree has a higher country
+# weight than the earlier draft so the completed branches are playable in-game.
+focus_tree = {
+	id = BR_GER_CONTINUATION
+	country = { factor = 0 modifier = { add = 1001 tag = GER } }
+	default = no
+
+	focus = {
+		id = BR_GER_continuation_settlement
+		icon = GFX_goal_generic_political_reform
+		x = 8 y = 0 cost = 5
+		completion_reward = { add_political_power = 75 add_stability = 0.05 }
+	}
+
+	focus = {
+		id = BR_GER_social_republic
+		icon = GFX_goal_generic_support_democracy
+		x = 2 y = 1 cost = 5
+		prerequisite = { focus = BR_GER_continuation_settlement }
+		mutually_exclusive = { focus = BR_GER_liberal_republic focus = BR_GER_imperial_restoration focus = BR_GER_workers_state }
+		completion_reward = { set_politics = { ruling_party = social_democracy elections_allowed = yes } add_stability = 0.05 }
+	}
+	focus = {
+		id = BR_GER_liberal_republic
+		icon = GFX_goal_generic_support_democracy
+		x = 6 y = 1 cost = 5
+		prerequisite = { focus = BR_GER_continuation_settlement }
+		mutually_exclusive = { focus = BR_GER_social_republic focus = BR_GER_imperial_restoration focus = BR_GER_workers_state }
+		completion_reward = { set_politics = { ruling_party = market_liberalism elections_allowed = yes } add_political_power = 50 }
+	}
+	focus = {
+		id = BR_GER_imperial_restoration
+		icon = GFX_goal_generic_political_pressure
+		x = 10 y = 1 cost = 5
+		prerequisite = { focus = BR_GER_continuation_settlement }
+		mutually_exclusive = { focus = BR_GER_social_republic focus = BR_GER_liberal_republic focus = BR_GER_workers_state }
+		completion_reward = { set_politics = { ruling_party = authoritarian_monarchism elections_allowed = no } add_war_support = 0.05 }
+	}
+	focus = {
+		id = BR_GER_workers_state
+		icon = GFX_goal_generic_support_communism
+		x = 14 y = 1 cost = 5
+		prerequisite = { focus = BR_GER_continuation_settlement }
+		mutually_exclusive = { focus = BR_GER_social_republic focus = BR_GER_liberal_republic focus = BR_GER_imperial_restoration }
+		completion_reward = { set_politics = { ruling_party = marxism_leninism elections_allowed = no } add_war_support = 0.05 }
+	}
+
+	# Social-democratic Germany: welfare, parliamentary government, and security.
+	focus = { id = BR_GER_welfare_compact icon = GFX_goal_generic_political_reform x = 1 y = 2 cost = 5 prerequisite = { focus = BR_GER_social_republic } completion_reward = { add_stability = 0.05 add_political_power = 50 } }
+	focus = { id = BR_GER_industrial_bargain icon = GFX_goal_generic_construct_civ_factory x = 3 y = 2 cost = 5 prerequisite = { focus = BR_GER_social_republic } completion_reward = { add_ideas = economy_cost } }
+	focus = { id = BR_GER_european_social_pact icon = GFX_goal_generic_improve_relations x = 1 y = 3 cost = 5 prerequisite = { focus = BR_GER_welfare_compact } completion_reward = { add_stability = 0.05 } }
+	focus = { id = BR_GER_republican_defence icon = GFX_goal_generic_army_doctrine x = 3 y = 3 cost = 5 prerequisite = { focus = BR_GER_industrial_bargain } completion_reward = { add_war_support = 0.05 add_政治_power = 25 } }
+
+	# Market-liberal Germany: finance, trade, and a defensive diplomatic bloc.
+	focus = { id = BR_GER_currency_reform icon = GFX_goal_generic_construct_civ_factory x = 5 y = 2 cost = 5 prerequisite = { focus = BR_GER_liberal_republic } completion_reward = { add_political_power = 50 } }
+	focus = { id = BR_GER_export_drive icon = GFX_goal_generic_trade icon = GFX_goal_generic_construct_infrastructure x = 7 y = 2 cost = 5 prerequisite = { focus = BR_GER_liberal_republic } completion_reward = { add_stability = 0.05 } }
+	focus = { id = BR_GER_central_european_market icon = GFX_goal_generic_trade x = 5 y = 3 cost = 5 prerequisite = { focus = BR_GER_currency_reform } completion_reward = { add_political_power = 50 } }
+	focus = { id = BR_GER_defensive_understanding icon = GFX_goal_generic_improve_relations x = 7 y = 3 cost = 5 prerequisite = { focus = BR_GER_export_drive } completion_reward = { add_war_support = 0.05 } }
+
+	# Imperial branch: restore the crown, consolidate the army, and negotiate influence.
+	focus = { id = BR_GER_crown_and_cabinet icon = GFX_goal_generic_political_pressure x = 9 y = 2 cost = 5 prerequisite = { focus = BR_GER_imperial_restoration } completion_reward = { add_political_power = 50 } }
+	focus = { id = BR_GER_general_staff_reorganisation icon = GFX_goal_generic_army_doctrine x = 11 y = 2 cost = 5 prerequisite = { focus = BR_GER_imperial_restoration } completion_reward = { add_war_support = 0.05 } }
+	focus = { id = BR_GER_imperial_customs_union icon = GFX_goal_generic_trade x = 9 y = 3 cost = 5 prerequisite = { focus = BR_GER_crown_and_cabinet } completion_reward = { add_stability = 0.05 } }
+	focus = { id = BR_GER_armaments_program icon = GFX_goal_generic_construct_mil_factory x = 11 y = 3 cost = 5 prerequisite = { focus = BR_GER_general_staff_reorganisation } completion_reward = { add_political_power = 25 } }
+
+	# Workers' state: organise industry, rebuild the army, and support allied labour movements.
+	focus = { id = BR_GER_factory_councils icon = GFX_goal_generic_support_communism x = 13 y = 2 cost = 5 prerequisite = { focus = BR_GER_workers_state } completion_reward = { add_stability = 0.05 } }
+	focus = { id = BR_GER_planned_reconstruction icon = GFX_goal_generic_construct_civ_factory x = 15 y = 2 cost = 5 prerequisite = { focus = BR_GER_workers_state } completion_reward = { add_political_power = 50 } }
+	focus = { id = BR_GER_red_army_reorganisation icon = GFX_goal_generic_army_doctrine x = 13 y = 3 cost = 5 prerequisite = { focus = BR_GER_factory_councils } completion_reward = { add_war_support = 0.05 } }
+	focus = { id = BR_GER_international_workers_front icon = GFX_goal_generic_improve_relations x = 15 y = 3 cost = 5 prerequisite = { focus = BR_GER_planned_reconstruction } completion_reward = { add_stability = 0.05 } }
+}
