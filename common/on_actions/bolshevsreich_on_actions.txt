@@ -4,4 +4,20 @@ on_actions = {
 			CHI = { country_event = { id = bolshevsreich.10 } }
 		}
 	}
+	# Check mod-country leadership daily and dismiss a political advisor if the
+	# same historical character has become that country's head of state/government.
+	on_daily = {
+		effect = {
+			GER = { country_event = { id = bolshevsreich.20 } }
+			AUS = { country_event = { id = bolshevsreich.20 } }
+			HUN = { country_event = { id = bolshevsreich.20 } }
+			BOH = { country_event = { id = bolshevsreich.20 } }
+			ILI = { country_event = { id = bolshevsreich.20 } }
+			GAL = { country_event = { id = bolshevsreich.20 } }
+			BDU = { country_event = { id = bolshevsreich.20 } }
+			CAT = { country_event = { id = bolshevsreich.20 } }
+			FIN = { country_event = { id = bolshevsreich.20 } }
+			MAF = { country_event = { id = bolshevsreich.20 } }
+		}
+	}
 }

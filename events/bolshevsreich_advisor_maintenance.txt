@@ -1,0 +1,104 @@
+add_namespace = bolshevsreich
+
+country_event = {
+	id = bolshevsreich.1
+	title = bolshevsreich.1.t
+	desc = bolshevsreich.1.d
+	picture = GFX_report_event_german_parliament
+	is_triggered_only = yes
+	option = {
+		name = bolshevsreich.1.a
+		ai_chance = { factor = 100 }
+	}
+}
+
+# Silent maintenance event: an advisor promoted to national leader is removed
+# from the advisor roster. Checks are limited to the mod's own country tags.
+country_event = {
+	id = bolshevsreich.20
+	hidden = yes
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = { original_tag = GER }
+			if = { limit = { has_country_leader = { character = GER_gustav_noske } } remove_advisor = GER_gustav_noske }
+			if = { limit = { has_country_leader = { character = GER_wilhelm_ii } } remove_advisor = GER_wilhelm_ii }
+			if = { limit = { has_country_leader = { character = GER_ernst_thalmann } } remove_advisor = GER_ernst_thalmann }
+			if = { limit = { has_country_leader = { character = GER_adolf_hitler } } remove_advisor = GER_adolf_hitler }
+			if = { limit = { has_country_leader = { character = GER_gustav_bauer } } remove_advisor = GER_gustav_bauer }
+			if = { limit = { has_country_leader = { character = GER_otto_wels } } remove_advisor = GER_otto_wels }
+			if = { limit = { has_country_leader = { character = GER_gregor_strasser } } remove_advisor = GER_gregor_strasser }
+			if = { limit = { has_country_leader = { character = GER_walter_ulbricht } } remove_advisor = GER_walter_ulbricht }
+			if = { limit = { has_country_leader = { character = GER_oskar_hippe } } remove_advisor = GER_oskar_hippe }
+			if = { limit = { has_country_leader = { character = GER_ernst_niekisch } } remove_advisor = GER_ernst_niekisch }
+		}
+		if = {
+			limit = { original_tag = AUS }
+			if = { limit = { has_country_leader = { character = AUS_engelbert_dollfuss } } remove_advisor = AUS_engelbert_dollfuss }
+			if = { limit = { has_country_leader = { character = AUS_karl_renner } } remove_advisor = AUS_karl_renner }
+			if = { limit = { has_country_leader = { character = AUS_wilhelm_miklas } } remove_advisor = AUS_wilhelm_miklas }
+			if = { limit = { has_country_leader = { character = AUS_julius_deutsch } } remove_advisor = AUS_julius_deutsch }
+			if = { limit = { has_country_leader = { character = AUS_otto_bauer } } remove_advisor = AUS_otto_bauer }
+			if = { limit = { has_country_leader = { character = AUS_otto_von_habsburg } } remove_advisor = AUS_otto_von_habsburg }
+		}
+		if = {
+			limit = { original_tag = HUN }
+			if = { limit = { has_country_leader = { character = HUN_miklos_horthy } } remove_advisor = HUN_miklos_horthy }
+			if = { limit = { has_country_leader = { character = HUN_gyula_gombos } } remove_advisor = HUN_gyula_gombos }
+			if = { limit = { has_country_leader = { character = HUN_bela_imredi } } remove_advisor = HUN_bela_imredi }
+			if = { limit = { has_country_leader = { character = HUN_ferenc_szalasi } } remove_advisor = HUN_ferenc_szalasi }
+			if = { limit = { has_country_leader = { character = HUN_istvan_friedrich } } remove_advisor = HUN_istvan_friedrich }
+			if = { limit = { has_country_leader = { character = HUN_matias_rakosi } } remove_advisor = HUN_matias_rakosi }
+		}
+		if = {
+			limit = { original_tag = BOH }
+			if = { limit = { has_country_leader = { character = BOH_edvard_benes } } remove_advisor = BOH_edvard_benes }
+			if = { limit = { has_country_leader = { character = BOH_antonin_svehla } } remove_advisor = BOH_antonin_svehla }
+			if = { limit = { has_country_leader = { character = BOH_klement_gottwald } } remove_advisor = BOH_klement_gottwald }
+			if = { limit = { has_country_leader = { character = BOH_radola_gajda } } remove_advisor = BOH_radola_gajda }
+			if = { limit = { has_country_leader = { character = BOH_karel_kramar } } remove_advisor = BOH_karel_kramar }
+		}
+		if = {
+			limit = { original_tag = ILI }
+			if = { limit = { has_country_leader = { character = ILI_milan_stojadinovic } } remove_advisor = ILI_milan_stojadinovic }
+			if = { limit = { has_country_leader = { character = ILI_josip_broz_tito } } remove_advisor = ILI_josip_broz_tito }
+			if = { limit = { has_country_leader = { character = ILI_svetozar_pribicevic } } remove_advisor = ILI_svetozar_pribicevic }
+			if = { limit = { has_country_leader = { character = ILI_dimitrije_ljotic } } remove_advisor = ILI_dimitrije_ljotic }
+		}
+		if = {
+			limit = { original_tag = GAL }
+			if = { limit = { has_country_leader = { character = GAL_joseph_pilsudski } } remove_advisor = GAL_joseph_pilsudski }
+			if = { limit = { has_country_leader = { character = GAL_wojciech_korfanty } } remove_advisor = GAL_wojciech_korfanty }
+			if = { limit = { has_country_leader = { character = GAL_ignacy_paderewski } } remove_advisor = GAL_ignacy_paderewski }
+			if = { limit = { has_country_leader = { character = GAL_norbert_barlicki } } remove_advisor = GAL_norbert_barlicki }
+			if = { limit = { has_country_leader = { character = GAL_marceli_nowotko } } remove_advisor = GAL_marceli_nowotko }
+			if = { limit = { has_country_leader = { character = GAL_roman_dmowski } } remove_advisor = GAL_roman_dmowski }
+		}
+		if = {
+			limit = { original_tag = BDU }
+			if = { limit = { has_country_leader = { character = BDU_adolf_friedrich_mecklenburg } } remove_advisor = BDU_adolf_friedrich_mecklenburg }
+			if = { limit = { has_country_leader = { character = BDU_paul_schiemann } } remove_advisor = BDU_paul_schiemann }
+			if = { limit = { has_country_leader = { character = BDU_august_winnig } } remove_advisor = BDU_august_winnig }
+			if = { limit = { has_country_leader = { character = BDU_adolf_silde } } remove_advisor = BDU_adolf_silde }
+			if = { limit = { has_country_leader = { character = BDU_karlis_ulmanis } } remove_advisor = BDU_karlis_ulmanis }
+		}
+		if = {
+			limit = { original_tag = CAT }
+			if = { limit = { has_country_leader = { character = CAT_lluis_companys } } remove_advisor = CAT_lluis_companys }
+			if = { limit = { has_country_leader = { character = CAT_francesc_macia } } remove_advisor = CAT_francesc_macia }
+			if = { limit = { has_country_leader = { character = CAT_francesc_cambo } } remove_advisor = CAT_francesc_cambo }
+			if = { limit = { has_country_leader = { character = CAT_andreu_nin } } remove_advisor = CAT_andreu_nin }
+			if = { limit = { has_country_leader = { character = CAT_joan_peiro } } remove_advisor = CAT_joan_peiro }
+			if = { limit = { has_country_leader = { character = CAT_josep_tarradellas } } remove_advisor = CAT_josep_tarradellas }
+		}
+		if = {
+			limit = { original_tag = FIN }
+			if = { limit = { has_country_leader = { character = FIN_risto_ryti } } remove_advisor = FIN_risto_ryti }
+			if = { limit = { has_country_leader = { character = FIN_carl_gustaf_mannerheim } } remove_advisor = FIN_carl_gustaf_mannerheim }
+			if = { limit = { has_country_leader = { character = FIN_vaino_tanner } } remove_advisor = FIN_vaino_tanner }
+			if = { limit = { has_country_leader = { character = FIN_otto_wille_kuusinen } } remove_advisor = FIN_otto_wille_kuusinen }
+			if = { limit = { has_country_leader = { character = FIN_juho_kusti_paaskivi } } remove_advisor = FIN_juho_kusti_paaskivi }
+			if = { limit = { has_country_leader = { character = FIN_aarne_saarinen } } remove_advisor = FIN_aarne_saarinen }
+		}
+	}
+}
