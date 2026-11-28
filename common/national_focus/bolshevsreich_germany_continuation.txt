@@ -1,18 +1,18 @@
-# German ideological focus tree: four 160-focus branches plus shared settlement.
-# Democratic, authoritarian, socialist, and religious routes share compatible
-# programmes while retaining ideology-specific opening choices.
+# German political tree: four mutually exclusive political routes.
+# Each ideology has four dedicated follow-up focuses, with a matching icon.
 focus_tree = {
 	id = BR_GER_CONTINUATION
 	country = { factor = 0 modifier = { add = 1001 tag = GER } }
 	default = no
 
-	focus = { id = BR_GER_continuation_settlement icon = GFX_goal_generic_political_reform x = 8 y = 0 cost = 5 completion_reward = { add_political_power = 75 add_stability = 0.05 } }
+	focus = { id = BR_GER_continuation_settlement icon = GFX_goal_generic_political_reform x = 10 y = 0 cost = 5 completion_reward = { add_political_power = 75 add_stability = 0.05 } }
 
-	focus = { id = BR_GER_democratic_branch icon = GFX_goal_generic_support_democracy x = 2 y = 1 cost = 5 prerequisite = { focus = BR_GER_continuation_settlement } mutually_exclusive = { focus = BR_GER_authoritarian_branch focus = BR_GER_socialist_branch focus = BR_GER_religious_branch } completion_reward = { set_politics = { elections_allowed = yes } add_stability = 0.05 } }
-	focus = { id = BR_GER_authoritarian_branch icon = GFX_goal_generic_political_pressure x = 6 y = 1 cost = 5 prerequisite = { focus = BR_GER_continuation_settlement } mutually_exclusive = { focus = BR_GER_democratic_branch focus = BR_GER_socialist_branch focus = BR_GER_religious_branch } completion_reward = { set_politics = { elections_allowed = no } add_war_support = 0.05 } }
-	focus = { id = BR_GER_socialist_branch icon = GFX_goal_generic_support_communism x = 10 y = 1 cost = 5 prerequisite = { focus = BR_GER_continuation_settlement } mutually_exclusive = { focus = BR_GER_democratic_branch focus = BR_GER_authoritarian_branch focus = BR_GER_religious_branch } completion_reward = { set_politics = { elections_allowed = no } add_war_support = 0.05 } }
-	focus = { id = BR_GER_religious_branch icon = GFX_goal_generic_political_reform x = 14 y = 1 cost = 5 prerequisite = { focus = BR_GER_continuation_settlement } mutually_exclusive = { focus = BR_GER_democratic_branch focus = BR_GER_authoritarian_branch focus = BR_GER_socialist_branch } completion_reward = { set_politics = { elections_allowed = no } add_stability = 0.05 } }
+	focus = { id = BR_GER_democratic_branch icon = GFX_goal_generic_support_democracy x = 2 y = 1 cost = 5 prerequisite = { focus = BR_GER_continuation_settlement } mutually_exclusive = { focus = BR_GER_authoritarian_branch focus = BR_GER_socialist_branch focus = BR_GER_religious_branch } completion_reward = { add_stability = 0.05 } }
+	focus = { id = BR_GER_authoritarian_branch icon = GFX_goal_generic_political_pressure x = 8 y = 1 cost = 5 prerequisite = { focus = BR_GER_continuation_settlement } mutually_exclusive = { focus = BR_GER_democratic_branch focus = BR_GER_socialist_branch focus = BR_GER_religious_branch } completion_reward = { add_war_support = 0.05 } }
+	focus = { id = BR_GER_socialist_branch icon = GFX_goal_generic_support_communism x = 14 y = 1 cost = 5 prerequisite = { focus = BR_GER_continuation_settlement } mutually_exclusive = { focus = BR_GER_democratic_branch focus = BR_GER_authoritarian_branch focus = BR_GER_religious_branch } completion_reward = { add_war_support = 0.05 } }
+	focus = { id = BR_GER_religious_branch icon = GFX_goal_generic_political_reform x = 20 y = 1 cost = 5 prerequisite = { focus = BR_GER_continuation_settlement } mutually_exclusive = { focus = BR_GER_democratic_branch focus = BR_GER_authoritarian_branch focus = BR_GER_socialist_branch } completion_reward = { add_stability = 0.05 } }
 
+	# Democratic ideology options
 	focus = { id = BR_GER_social_democracy icon = GFX_goal_generic_support_democracy x = 0 y = 2 cost = 5 prerequisite = { focus = BR_GER_democratic_branch } completion_reward = { set_politics = { ruling_party = social_democracy elections_allowed = yes } } }
 	focus = { id = BR_GER_market_liberalism icon = GFX_goal_generic_trade x = 1 y = 2 cost = 5 prerequisite = { focus = BR_GER_democratic_branch } completion_reward = { set_politics = { ruling_party = market_liberalism elections_allowed = yes } } }
 	focus = { id = BR_GER_conservatism icon = GFX_goal_generic_political_reform x = 2 y = 2 cost = 5 prerequisite = { focus = BR_GER_democratic_branch } completion_reward = { set_politics = { ruling_party = conservatism elections_allowed = yes } } }
@@ -20,6 +20,7 @@ focus_tree = {
 	focus = { id = BR_GER_social_liberalism icon = GFX_goal_generic_support_democracy x = 4 y = 2 cost = 5 prerequisite = { focus = BR_GER_democratic_branch } completion_reward = { set_politics = { ruling_party = social_liberalism elections_allowed = yes } } }
 	focus = { id = BR_GER_democratic_socialism icon = GFX_goal_generic_support_communism x = 5 y = 2 cost = 5 prerequisite = { focus = BR_GER_democratic_branch } completion_reward = { set_politics = { ruling_party = democratic_socialism elections_allowed = yes } } }
 
+	# Authoritarian ideology options
 	focus = { id = BR_GER_fascism icon = GFX_goal_generic_political_pressure x = 6 y = 2 cost = 5 prerequisite = { focus = BR_GER_authoritarian_branch } completion_reward = { set_politics = { ruling_party = fascism elections_allowed = no } } }
 	focus = { id = BR_GER_authoritarian_nationalism icon = GFX_goal_generic_political_pressure x = 7 y = 2 cost = 5 prerequisite = { focus = BR_GER_authoritarian_branch } completion_reward = { set_politics = { ruling_party = authoritarian_nationalism elections_allowed = no } } }
 	focus = { id = BR_GER_corporativism icon = GFX_goal_generic_political_reform x = 8 y = 2 cost = 5 prerequisite = { focus = BR_GER_authoritarian_branch } completion_reward = { set_politics = { ruling_party = corporativism elections_allowed = no } } }
@@ -27,6 +28,7 @@ focus_tree = {
 	focus = { id = BR_GER_absolute_monarchy icon = GFX_goal_generic_political_pressure x = 10 y = 2 cost = 5 prerequisite = { focus = BR_GER_authoritarian_branch } completion_reward = { set_politics = { ruling_party = absolute_monarchy elections_allowed = no } } }
 	focus = { id = BR_GER_authoritarian_monarchism icon = GFX_goal_generic_political_pressure x = 11 y = 2 cost = 5 prerequisite = { focus = BR_GER_authoritarian_branch } completion_reward = { set_politics = { ruling_party = authoritarian_monarchism elections_allowed = no } } }
 
+	# Socialist ideology options
 	focus = { id = BR_GER_marxism_leninism icon = GFX_goal_generic_support_communism x = 12 y = 2 cost = 5 prerequisite = { focus = BR_GER_socialist_branch } completion_reward = { set_politics = { ruling_party = marxism_leninism elections_allowed = no } } }
 	focus = { id = BR_GER_trotskyism icon = GFX_goal_generic_support_communism x = 13 y = 2 cost = 5 prerequisite = { focus = BR_GER_socialist_branch } completion_reward = { set_politics = { ruling_party = trotskyism elections_allowed = no } } }
 	focus = { id = BR_GER_stalinism icon = GFX_goal_generic_support_communism x = 14 y = 2 cost = 5 prerequisite = { focus = BR_GER_socialist_branch } completion_reward = { set_politics = { ruling_party = stalinism elections_allowed = no } } }
@@ -34,94 +36,8 @@ focus_tree = {
 	focus = { id = BR_GER_anarcho_communism icon = GFX_goal_generic_support_communism x = 16 y = 2 cost = 5 prerequisite = { focus = BR_GER_socialist_branch } completion_reward = { set_politics = { ruling_party = anarcho_communism elections_allowed = no } } }
 	focus = { id = BR_GER_national_bolshevism icon = GFX_goal_generic_support_communism x = 17 y = 2 cost = 5 prerequisite = { focus = BR_GER_socialist_branch } completion_reward = { set_politics = { ruling_party = national_bolshevism elections_allowed = no } } }
 
-	focus = { id = BR_GER_islamism icon = GFX_goal_generic_political_reform x = 18 y = 2 cost = 5 prerequisite = { focus = BR_GER_religious_branch } completion_reward = { set_politics = { ruling_party = islamism elections_allowed = no } } }
-	focus = { id = BR_GER_theocracy icon = GFX_goal_generic_political_reform x = 19 y = 2 cost = 5 prerequisite = { focus = BR_GER_religious_branch } completion_reward = { set_politics = { ruling_party = theocracy elections_allowed = no } } }
+	# Religious ideology options
+	focus = { id = BR_GER_islamism icon = GFX_goal_generic_political_reform x = 19 y = 2 cost = 5 prerequisite = { focus = BR_GER_religious_branch } completion_reward = { set_politics = { ruling_party = islamism elections_allowed = no } } }
+	focus = { id = BR_GER_theocracy icon = GFX_goal_generic_political_reform x = 20 y = 2 cost = 5 prerequisite = { focus = BR_GER_religious_branch } completion_reward = { set_politics = { ruling_party = theocracy elections_allowed = no } } }
 
-	# Shared democracy and social programme: 20 steps.
-	focus = { id = BR_GER_dem_01 icon = GFX_goal_generic_political_reform x = 0 y = 3 cost = 5 prerequisite = { focus = BR_GER_social_democracy } completion_reward = { add_political_power = 10 } }
-	focus = { id = BR_GER_dem_02 icon = GFX_goal_generic_support_democracy x = 0 y = 4 cost = 5 prerequisite = { focus = BR_GER_dem_01 } completion_reward = { add_stability = 0.01 } }
-	focus = { id = BR_GER_dem_03 icon = GFX_goal_generic_construct_civ_factory x = 0 y = 5 cost = 5 prerequisite = { focus = BR_GER_dem_02 } completion_reward = { add_political_power = 10 } }
-	focus = { id = BR_GER_dem_04 icon = GFX_goal_generic_trade x = 0 y = 6 cost = 5 prerequisite = { focus = BR_GER_dem_03 } completion_reward = { add_stability = 0.01 } }
-	focus = { id = BR_GER_dem_05 icon = GFX_goal_generic_army_doctrine x = 0 y = 7 cost = 5 prerequisite = { focus = BR_GER_dem_04 } completion_reward = { add_war_support = 0.01 } }
-	focus = { id = BR_GER_dem_06 icon = GFX_goal_generic_improve_relations x = 0 y = 8 cost = 5 prerequisite = { focus = BR_GER_dem_05 } completion_reward = { add_political_power = 10 } }
-	focus = { id = BR_GER_dem_07 icon = GFX_goal_generic_scientific_exchange x = 0 y = 9 cost = 5 prerequisite = { focus = BR_GER_dem_06 } completion_reward = { add_research_slot = 1 } }
-	focus = { id = BR_GER_dem_08 icon = GFX_goal_generic_navy_doctrine x = 0 y = 10 cost = 5 prerequisite = { focus = BR_GER_dem_07 } completion_reward = { add_navy_experience = 25 } }
-	focus = { id = BR_GER_dem_09 icon = GFX_goal_generic_air_doctrine x = 0 y = 11 cost = 5 prerequisite = { focus = BR_GER_dem_08 } completion_reward = { add_air_experience = 25 } }
-	focus = { id = BR_GER_dem_10 icon = GFX_goal_generic_construct_mil_factory x = 0 y = 12 cost = 5 prerequisite = { focus = BR_GER_dem_09 } completion_reward = { add_building = { type = arms_factory level = 1 } } }
-	focus = { id = BR_GER_dem_11 icon = GFX_goal_generic_political_reform x = 1 y = 3 cost = 5 prerequisite = { focus = BR_GER_democratic_branch } completion_reward = { add_political_power = 10 } }
-	focus = { id = BR_GER_dem_12 icon = GFX_goal_generic_support_democracy x = 1 y = 4 cost = 5 prerequisite = { focus = BR_GER_dem_11 } completion_reward = { add_stability = 0.01 } }
-	focus = { id = BR_GER_dem_13 icon = GFX_goal_generic_construct_civ_factory x = 1 y = 5 cost = 5 prerequisite = { focus = BR_GER_dem_12 } completion_reward = { add_political_power = 10 } }
-	focus = { id = BR_GER_dem_14 icon = GFX_goal_generic_trade x = 1 y = 6 cost = 5 prerequisite = { focus = BR_GER_dem_13 } completion_reward = { add_stability = 0.01 } }
-	focus = { id = BR_GER_dem_15 icon = GFX_goal_generic_army_doctrine x = 1 y = 7 cost = 5 prerequisite = { focus = BR_GER_dem_14 } completion_reward = { add_war_support = 0.01 } }
-	focus = { id = BR_GER_dem_16 icon = GFX_goal_generic_improve_relations x = 1 y = 8 cost = 5 prerequisite = { focus = BR_GER_dem_15 } completion_reward = { add_political_power = 10 } }
-	focus = { id = BR_GER_dem_17 icon = GFX_goal_generic_scientific_exchange x = 1 y = 9 cost = 5 prerequisite = { focus = BR_GER_dem_16 } completion_reward = { add_research_slot = 1 } }
-	focus = { id = BR_GER_dem_18 icon = GFX_goal_generic_navy_doctrine x = 1 y = 10 cost = 5 prerequisite = { focus = BR_GER_dem_17 } completion_reward = { add_navy_experience = 25 } }
-	focus = { id = BR_GER_dem_19 icon = GFX_goal_generic_air_doctrine x = 1 y = 11 cost = 5 prerequisite = { focus = BR_GER_dem_18 } completion_reward = { add_air_experience = 25 } }
-	focus = { id = BR_GER_dem_20 icon = GFX_goal_generic_construct_mil_factory x = 1 y = 12 cost = 5 prerequisite = { focus = BR_GER_dem_19 } completion_reward = { add_building = { type = arms_factory level = 1 } } }
-
-	# Authoritarian programme: 20 steps.
-	focus = { id = BR_GER_aut_01 icon = GFX_goal_generic_political_pressure x = 6 y = 3 cost = 5 prerequisite = { focus = BR_GER_authoritarian_branch } completion_reward = { add_political_power = 15 } }
-	focus = { id = BR_GER_aut_02 icon = GFX_goal_generic_army_doctrine x = 6 y = 4 cost = 5 prerequisite = { focus = BR_GER_aut_01 } completion_reward = { add_war_support = 0.01 } }
-	focus = { id = BR_GER_aut_03 icon = GFX_goal_generic_construct_mil_factory x = 6 y = 5 cost = 5 prerequisite = { focus = BR_GER_aut_02 } completion_reward = { add_building = { type = arms_factory level = 1 } } }
-	focus = { id = BR_GER_aut_04 icon = GFX_goal_generic_political_reform x = 6 y = 6 cost = 5 prerequisite = { focus = BR_GER_aut_03 } completion_reward = { add_stability = 0.01 } }
-	focus = { id = BR_GER_aut_05 icon = GFX_goal_generic_demand_territory x = 6 y = 7 cost = 5 prerequisite = { focus = BR_GER_aut_04 } completion_reward = { add_political_power = 15 } }
-	focus = { id = BR_GER_aut_06 icon = GFX_goal_generic_construct_civ_factory x = 6 y = 8 cost = 5 prerequisite = { focus = BR_GER_aut_05 } completion_reward = { add_building = { type = industrial_complex level = 1 } } }
-	focus = { id = BR_GER_aut_07 icon = GFX_goal_generic_trade x = 6 y = 9 cost = 5 prerequisite = { focus = BR_GER_aut_06 } completion_reward = { add_political_power = 10 } }
-	focus = { id = BR_GER_aut_08 icon = GFX_goal_generic_navy_doctrine x = 6 y = 10 cost = 5 prerequisite = { focus = BR_GER_aut_07 } completion_reward = { add_navy_experience = 25 } }
-	focus = { id = BR_GER_aut_09 icon = GFX_goal_generic_air_doctrine x = 6 y = 11 cost = 5 prerequisite = { focus = BR_GER_aut_08 } completion_reward = { add_air_experience = 25 } }
-	focus = { id = BR_GER_aut_10 icon = GFX_goal_generic_scientific_exchange x = 6 y = 12 cost = 5 prerequisite = { focus = BR_GER_aut_09 } completion_reward = { add_research_slot = 1 } }
-	focus = { id = BR_GER_aut_11 icon = GFX_goal_generic_political_pressure x = 7 y = 3 cost = 5 prerequisite = { focus = BR_GER_authoritarian_branch } completion_reward = { add_political_power = 15 } }
-	focus = { id = BR_GER_aut_12 icon = GFX_goal_generic_army_doctrine x = 7 y = 4 cost = 5 prerequisite = { focus = BR_GER_aut_11 } completion_reward = { add_war_support = 0.01 } }
-	focus = { id = BR_GER_aut_13 icon = GFX_goal_generic_construct_mil_factory x = 7 y = 5 cost = 5 prerequisite = { focus = BR_GER_aut_12 } completion_reward = { add_building = { type = arms_factory level = 1 } } }
-	focus = { id = BR_GER_aut_14 icon = GFX_goal_generic_political_reform x = 7 y = 6 cost = 5 prerequisite = { focus = BR_GER_aut_13 } completion_reward = { add_stability = 0.01 } }
-	focus = { id = BR_GER_aut_15 icon = GFX_goal_generic_demand_territory x = 7 y = 7 cost = 5 prerequisite = { focus = BR_GER_aut_14 } completion_reward = { add_political_power = 15 } }
-	focus = { id = BR_GER_aut_16 icon = GFX_goal_generic_construct_civ_factory x = 7 y = 8 cost = 5 prerequisite = { focus = BR_GER_aut_15 } completion_reward = { add_building = { type = industrial_complex level = 1 } } }
-	focus = { id = BR_GER_aut_17 icon = GFX_goal_generic_trade x = 7 y = 9 cost = 5 prerequisite = { focus = BR_GER_aut_16 } completion_reward = { add_political_power = 10 } }
-	focus = { id = BR_GER_aut_18 icon = GFX_goal_generic_navy_doctrine x = 7 y = 10 cost = 5 prerequisite = { focus = BR_GER_aut_17 } completion_reward = { add_navy_experience = 25 } }
-	focus = { id = BR_GER_aut_19 icon = GFX_goal_generic_air_doctrine x = 7 y = 11 cost = 5 prerequisite = { focus = BR_GER_aut_18 } completion_reward = { add_air_experience = 25 } }
-	focus = { id = BR_GER_aut_20 icon = GFX_goal_generic_scientific_exchange x = 7 y = 12 cost = 5 prerequisite = { focus = BR_GER_aut_19 } completion_reward = { add_research_slot = 1 } }
-
-	# Socialist programme: 20 steps.
-	focus = { id = BR_GER_soc_01 icon = GFX_goal_generic_support_communism x = 12 y = 3 cost = 5 prerequisite = { focus = BR_GER_socialist_branch } completion_reward = { add_stability = 0.01 } }
-	focus = { id = BR_GER_soc_02 icon = GFX_goal_generic_construct_civ_factory x = 12 y = 4 cost = 5 prerequisite = { focus = BR_GER_soc_01 } completion_reward = { add_building = { type = industrial_complex level = 1 } } }
-	focus = { id = BR_GER_soc_03 icon = GFX_goal_generic_army_doctrine x = 12 y = 5 cost = 5 prerequisite = { focus = BR_GER_soc_02 } completion_reward = { add_war_support = 0.01 } }
-	focus = { id = BR_GER_soc_04 icon = GFX_goal_generic_political_reform x = 12 y = 6 cost = 5 prerequisite = { focus = BR_GER_soc_03 } completion_reward = { add_political_power = 10 } }
-	focus = { id = BR_GER_soc_05 icon = GFX_goal_generic_improve_relations x = 12 y = 7 cost = 5 prerequisite = { focus = BR_GER_soc_04 } completion_reward = { add_stability = 0.01 } }
-	focus = { id = GFX_goal_generic_construct_mil_factory x = 12 y = 8 cost = 5 prerequisite = { focus = BR_GER_soc_05 } completion_reward = { add_building = { type = arms_factory level = 1 } } }
-	focus = { id = BR_GER_soc_07 icon = GFX_goal_generic_trade x = 12 y = 9 cost = 5 prerequisite = { focus = BR_GER_soc_06 } completion_reward = { add_political_power = 10 } }
-	focus = { id = BR_GER_soc_08 icon = GFX_goal_generic_navy_doctrine x = 12 y = 10 cost = 5 prerequisite = { focus = BR_GER_soc_07 } completion_reward = { add_navy_experience = 25 } }
-	focus = { id = BR_GER_soc_09 icon = GFX_goal_generic_air_doctrine x = 12 y = 11 cost = 5 prerequisite = { focus = BR_GER_soc_08 } completion_reward = { add_air_experience = 25 } }
-	focus = { id = BR_GER_soc_10 icon = GFX_goal_generic_scientific_exchange x = 12 y = 12 cost = 5 prerequisite = { focus = BR_GER_soc_09 } completion_reward = { add_research_slot = 1 } }
-	focus = { id = BR_GER_soc_11 icon = GFX_goal_generic_support_communism x = 13 y = 3 cost = 5 prerequisite = { focus = BR_GER_socialist_branch } completion_reward = { add_stability = 0.01 } }
-	focus = { id = BR_GER_soc_12 icon = GFX_goal_generic_construct_civ_factory x = 13 y = 4 cost = 5 prerequisite = { focus = BR_GER_soc_11 } completion_reward = { add_building = { type = industrial_complex level = 1 } } }
-	focus = { id = BR_GER_soc_13 icon = GFX_goal_generic_army_doctrine x = 13 y = 5 cost = 5 prerequisite = { focus = BR_GER_soc_12 } completion_reward = { add_war_support = 0.01 } }
-	focus = { id = BR_GER_soc_14 icon = GFX_goal_generic_political_reform x = 13 y = 6 cost = 5 prerequisite = { focus = BR_GER_soc_13 } completion_reward = { add_political_power = 10 } }
-	focus = { id = BR_GER_soc_15 icon = GFX_goal_generic_improve_relations x = 13 y = 7 cost = 5 prerequisite = { focus = BR_GER_soc_14 } completion_reward = { add_stability = 0.01 } }
-	focus = { id = BR_GER_soc_16 icon = GFX_goal_generic_construct_mil_factory x = 13 y = 8 cost = 5 prerequisite = { focus = BR_GER_soc_15 } completion_reward = { add_building = { type = arms_factory level = 1 } } }
-	focus = { id = BR_GER_soc_17 icon = GFX_goal_generic_trade x = 13 y = 9 cost = 5 prerequisite = { focus = BR_GER_soc_16 } completion_reward = { add_political_power = 10 } }
-	focus = { id = BR_GER_soc_18 icon = GFX_goal_generic_navy_doctrine x = 13 y = 10 cost = 5 prerequisite = { focus = BR_GER_soc_17 } completion_reward = { add_navy_experience = 25 } }
-	focus = { id = BR_GER_soc_19 icon = GFX_goal_generic_air_doctrine x = 13 y = 11 cost = 5 prerequisite = { focus = BR_GER_soc_18 } completion_reward = { add_air_experience = 25 } }
-	focus = { id = BR_GER_soc_20 icon = GFX_goal_generic_scientific_exchange x = 13 y = 12 cost = 5 prerequisite = { focus = BR_GER_soc_19 } completion_reward = { add_research_slot = 1 } }
-
-	# Religious programme: 20 steps.
-	focus = { id = BR_GER_rel_01 icon = GFX_goal_generic_political_reform x = 18 y = 3 cost = 5 prerequisite = { focus = BR_GER_religious_branch } completion_reward = { add_stability = 0.01 } }
-	focus = { id = BR_GER_rel_02 icon = GFX_goal_generic_support_democracy x = 18 y = 4 cost = 5 prerequisite = { focus = BR_GER_rel_01 } completion_reward = { add_political_power = 10 } }
-	focus = { id = BR_GER_rel_03 icon = GFX_goal_generic_improve_relations x = 18 y = 5 cost = 5 prerequisite = { focus = BR_GER_rel_02 } completion_reward = { add_stability = 0.01 } }
-	focus = { id = BR_GER_rel_04 icon = GFX_goal_generic_construct_civ_factory x = 18 y = 6 cost = 5 prerequisite = { focus = BR_GER_rel_03 } completion_reward = { add_building = { type = industrial_complex level = 1 } } }
-	focus = { id = BR_GER_rel_05 icon = GFX_goal_generic_trade x = 18 y = 7 cost = 5 prerequisite = { focus = BR_GER_rel_04 } completion_reward = { add_political_power = 10 } }
-	focus = { id = BR_GER_rel_06 icon = GFX_goal_generic_army_doctrine x = 18 y = 8 cost = 5 prerequisite = { focus = BR_GER_rel_05 } completion_reward = { add_war_support = 0.01 } }
-	focus = { id = BR_GER_rel_07 icon = GFX_goal_generic_navy_doctrine x = 18 y = 9 cost = 5 prerequisite = { focus = BR_GER_rel_06 } completion_reward = { add_navy_experience = 25 } }
-	focus = { id = BR_GER_rel_08 icon = GFX_goal_generic_air_doctrine x = 18 y = 10 cost = 5 prerequisite = { focus = BR_GER_rel_07 } completion_reward = { add_air_experience = 25 } }
-	focus = { id = BR_GER_rel_09 icon = GFX_goal_generic_scientific_exchange x = 18 y = 11 cost = 5 prerequisite = { focus = BR_GER_rel_08 } completion_reward = { add_research_slot = 1 } }
-	focus = { id = BR_GER_rel_10 icon = GFX_goal_generic_construct_mil_factory x = 18 y = 12 cost = 5 prerequisite = { focus = BR_GER_rel_09 } completion_reward = { add_building = { type = arms_factory level = 1 } } }
-	focus = { id = BR_GER_rel_11 icon = GFX_goal_generic_political_reform x = 19 y = 3 cost = 5 prerequisite = { focus = BR_GER_religious_branch } completion_reward = { add_stability = 0.01 } }
-	focus = { id = BR_GER_rel_12 icon = GFX_goal_generic_support_democracy x = 19 y = 4 cost = 5 prerequisite = { focus = BR_GER_rel_11 } completion_reward = { add_political_power = 10 } }
-	focus = { id = BR_GER_rel_13 icon = GFX_goal_generic_improve_relations x = 19 y = 5 cost = 5 prerequisite = { focus = BR_GER_rel_12 } completion_reward = { add_stability = 0.01 } }
-	focus = { id = BR_GER_rel_14 icon = GFX_goal_generic_construct_civ_factory x = 19 y = 6 cost = 5 prerequisite = { focus = BR_GER_rel_13 } completion_reward = { add_building = { type = industrial_complex level = 1 } } }
-	focus = { id = BR_GER_rel_15 icon = GFX_goal_generic_trade x = 19 y = 7 cost = 5 prerequisite = { focus = BR_GER_rel_14 } completion_reward = { add_political_power = 10 } }
-	focus = { id = BR_GER_rel_16 icon = GFX_goal_generic_army_doctrine x = 19 y = 8 cost = 5 prerequisite = { focus = BR_GER_rel_15 } completion_reward = { add_war_support = 0.01 } }
-	focus = { id = BR_GER_rel_17 icon = GFX_goal_generic_navy_doctrine x = 19 y = 9 cost = 5 prerequisite = { focus = BR_GER_rel_16 } completion_reward = { add_navy_experience = 25 } }
-	focus = { id = BR_GER_rel_18 icon = GFX_goal_generic_air_doctrine x = 19 y = 10 cost = 5 prerequisite = { focus = BR_GER_rel_17 } completion_reward = { add_air_experience = 25 } }
-	focus = { id = BR_GER_rel_19 icon = GFX_goal_generic_scientific_exchange x = 19 y = 11 cost = 5 prerequisite = { focus = BR_GER_rel_18 } completion_reward = { add_research_slot = 1 } }
-	focus = { id = BR_GER_rel_20 icon = GFX_goal_generic_construct_mil_factory x = 19 y = 12 cost = 5 prerequisite = { focus = BR_GER_rel_19 } completion_reward = { add_building = { type = arms_factory level = 1 } } }
-}
+	# Each ideology has four exclusive focuses in sequence, on its own column.
