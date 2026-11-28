@@ -1,0 +1,62 @@
+social_democracy = {
+	types = { social_democracy }
+	dynamic_faction_names = { "FACTION_NAME_SOCIAL_DEMOCRACY" }
+	color = { 230 25 75 }
+	rules = { can_create_factions = yes can_declare_war = yes can_join_factions = yes can_kick_from_faction = yes can_send_volunteers = yes }
+	war_impact_on_world_tension = 0.5
+	faction_impact_on_world_tension = 0.5
+}
+
+market_liberalism = {
+	types = { market_liberalism }
+	dynamic_faction_names = { "FACTION_NAME_MARKET_LIBERALISM" }
+	color = { 0 120 200 }
+	rules = { can_create_factions = yes can_declare_war = yes can_join_factions = yes can_kick_from_faction = yes can_send_volunteers = yes }
+	war_impact_on_world_tension = 0.5
+	faction_impact_on_world_tension = 0.5
+}
+
+anarcho_communism = {
+	types = { anarcho_communism }
+	dynamic_faction_names = { "FACTION_NAME_ANARCHO_COMMUNISM" }
+	color = { 180 40 40 }
+	rules = { can_create_factions = yes can_declare_war = yes can_join_factions = yes can_kick_from_faction = yes can_send_volunteers = yes }
+	war_impact_on_world_tension = 0.8
+	faction_impact_on_world_tension = 0.7
+}
+
+trotskyism = {
+	types = { trotskyism }
+	dynamic_faction_names = { "FACTION_NAME_TROTSKYISM" }
+	color = { 210 40 40 }
+	rules = { can_create_factions = yes can_declare_war = yes can_join_factions = yes can_kick_from_faction = yes can_send_volunteers = yes }
+	war_impact_on_world_tension = 0.8
+	faction_impact_on_world_tension = 0.7
+}
+
+marxism_leninism = {
+	types = { marxism_leninism }
+	dynamic_faction_names = { "FACTION_NAME_MARXISM_LENINISM" }
+	color = { 150 0 0 }
+	rules = { can_create_factions = yes can_declare_war = yes can_join_factions = yes can_kick_from_faction = yes can_send_volunteers = yes }
+	war_impact_on_world_tension = 0.8
+	faction_impact_on_world_tension = 0.7
+}
+
+stalinism = {
+	types = { stalinism }
+	dynamic_faction_names = { "FACTION_NAME_STALINISM" }
+	color = { 120 0 0 }
+	rules = { can_create_factions = yes can_declare_war = yes can_join_factions = yes can_kick_from_faction = yes can_send_volunteers = yes }
+	war_impact_on_world_tension = 0.85
+	faction_impact_on_world_tension = 0.75
+}
+
+authoritarian_monarchism = {
+	types = { authoritarian_monarchism }
+	dynamic_faction_names = { "FACTION_NAME_AUTHORITARIAN_MONARCHISM" }
+	color = { 80 70 120 }
+	rules = { can_create_factions = yes can_declare_war = yes can_join_factions = yes can_kick_from_faction = yes can_send_volunteers = yes }
+	war_impact_on_world_tension = 0.75
+	faction_impact_on_world_tension = 0.65
+}

@@ -1,14 +1,1 @@
-# Bolshevsreich ideology subtype additions. These are grouped under the four vanilla ideology families
-# for compatibility with the vanilla political system and no-DLC setup.
-
-democratic = {
- types = { social_democracy market_liberalism }
-}
-
-communism = {
- types = { anarcho_communism trotskyism marxism_leninism stalinism }
-}
-
-neutrality = {
- types = { authoritarian_monarchism }
-}
+# File kept for compatibility: all previous subtype definitions were removed.

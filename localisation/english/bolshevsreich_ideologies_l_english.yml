@@ -6,3 +6,11 @@
  marxism_leninism:0 "Marxism-Leninism"
  stalinism:0 "Stalinism"
  authoritarian_monarchism:0 "Authoritarian Monarchism"
+
+ FACTION_NAME_SOCIAL_DEMOCRACY:0 "Social Democratic Bloc"
+ FACTION_NAME_MARKET_LIBERALISM:0 "Liberal Economic Alliance"
+ FACTION_NAME_ANARCHO_COMMUNISM:0 "Anarchist Solidarity"
+ FACTION_NAME_TROTSKYISM:0 "Fourth International"
+ FACTION_NAME_MARXISM_LENINISM:0 "Communist Bloc"
+ FACTION_NAME_STALINISM:0 "Red Entente"
+ FACTION_NAME_AUTHORITARIAN_MONARCHISM:0 "Monarchist Pact"
